@@ -1,0 +1,65 @@
+/* Text and controls layered above the sky. */
+.sky-title {
+  position: absolute;
+  left: 50%;
+  bottom: clamp(1.5rem, 6vh, 3.5rem);
+  transform: translateX(-50%);
+  width: min(90vw, 44rem);
+  text-align: center;
+  pointer-events: none;
+  transition: opacity var(--duration-medium) var(--ease-gentle);
+}
+
+.sky-title--hidden {
+  opacity: 0;
+}
+
+.sky-title__heading {
+  margin: 0;
+  font: 400 clamp(1.6rem, 3vw, 2.5rem) var(--font-serif);
+  letter-spacing: 0.04em;
+}
+
+.sky-title__subtitle,
+.sky-title__hint {
+  margin: 0.5rem 0 0;
+  font-size: clamp(0.8rem, 1.1vw, 0.95rem);
+  letter-spacing: 0.14em;
+  color: var(--color-text-muted);
+}
+
+.sky-title__hint {
+  color: var(--color-text-faint);
+  text-transform: uppercase;
+  font-size: 0.72rem;
+  letter-spacing: 0.3em;
+}
+
+.back-button {
+  position: absolute;
+  top: var(--edge-space);
+  left: var(--edge-space);
+  padding: 0.35rem 0.1rem;
+  font-size: 0.85rem;
+  letter-spacing: 0.08em;
+  color: var(--color-text-muted);
+  transition: color var(--duration-fast);
+  animation: fade-in var(--duration-medium) var(--ease-gentle) both;
+}
+
+.back-button:hover {
+  color: var(--color-text);
+}
+
+.text-button {
+  margin-top: 0.9rem;
+  font-size: 0.95rem;
+  letter-spacing: 0.06em;
+  color: var(--color-gold);
+}
+
+@keyframes fade-in {
+  from {
+    opacity: 0;
+  }
+}

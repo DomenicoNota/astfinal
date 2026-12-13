@@ -1,0 +1,10 @@
+/* The optional illustration revealed behind a focused constellation. */
+.constellation__overlay {
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity var(--duration-slow) var(--ease-gentle) 0.5s;
+}
+
+.constellation--focused .constellation__overlay {
+  opacity: var(--overlay-opacity);
+}

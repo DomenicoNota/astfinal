@@ -1,0 +1,66 @@
+/* Constellation states: idle (selectable), focused, reading and dimmed. */
+.constellation {
+  outline: none;
+  transition: opacity var(--duration-medium) var(--ease-gentle);
+}
+
+.constellation--idle {
+  cursor: pointer;
+}
+
+.constellation--dimmed {
+  opacity: 0.12;
+  pointer-events: none;
+}
+
+.constellation__hit-area {
+  fill: transparent;
+  pointer-events: none;
+}
+
+.constellation--idle .constellation__hit-area {
+  pointer-events: all;
+}
+
+.constellation__line {
+  stroke: var(--accent);
+  stroke-opacity: 0.32;
+  stroke-width: 1;
+  transition: stroke-opacity var(--duration-fast), stroke-width var(--duration-fast);
+}
+
+.constellation--idle:is(:hover, :focus-visible) .constellation__line {
+  stroke-opacity: 0.75;
+  stroke-width: 1.5;
+}
+
+.constellation--focused .constellation__line {
+  stroke-opacity: 0.55;
+}
+
+.constellation--reading .constellation__line {
+  stroke-opacity: 0.22;
+}
+
+.constellation--reading .constellation__line--active {
+  stroke-opacity: 0.8;
+  stroke-width: 1.4;
+}
+
+.constellation__label {
+  fill: var(--accent);
+  fill-opacity: 0.42;
+  font: 500 12px var(--font-sans);
+  letter-spacing: 0.34em;
+  text-transform: uppercase;
+  pointer-events: none;
+  transition: fill-opacity var(--duration-fast), opacity var(--duration-medium);
+}
+
+.constellation--idle:is(:hover, :focus-visible) .constellation__label {
+  fill-opacity: 0.95;
+}
+
+.constellation--focused .constellation__label {
+  opacity: 0;
+}

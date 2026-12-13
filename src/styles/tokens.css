@@ -1,0 +1,26 @@
+/* Design tokens shared by every stylesheet. */
+:root {
+  --color-sky-deep: #02040b;
+  --color-sky-mid: #050a1c;
+  --color-sky-glow: #0b1633;
+  --color-background-star: #dbe3ff;
+  --color-star: #fff5df;
+  --color-text: #efe8d6;
+  --color-text-muted: rgba(239, 232, 214, 0.62);
+  --color-text-faint: rgba(239, 232, 214, 0.4);
+  --color-gold: #f3d89a;
+
+  --panel-background: rgba(8, 13, 30, 0.66);
+  --panel-border: rgba(243, 216, 154, 0.16);
+  --panel-blur: 10px;
+
+  --font-serif: 'Iowan Old Style', 'Palatino Linotype', Palatino, 'Book Antiqua', Georgia, serif;
+  --font-sans: 'Avenir Next', Avenir, 'Segoe UI', system-ui, -apple-system, sans-serif;
+
+  --ease-gentle: cubic-bezier(0.4, 0, 0.2, 1);
+  --duration-fast: 0.35s;
+  --duration-medium: 0.8s;
+  --duration-slow: 1.6s;
+
+  --edge-space: clamp(1rem, 3vw, 2.75rem);
+}

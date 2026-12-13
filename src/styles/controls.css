@@ -1,0 +1,35 @@
+/* Previous / next arrows and progress under the reading panel. */
+.reading-controls {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 0.6rem;
+  padding-top: 0.7rem;
+  border-top: 1px solid var(--panel-border);
+}
+
+.reading-controls__button {
+  width: 2.25rem;
+  height: 2.25rem;
+  font-size: 1.5rem;
+  line-height: 1;
+  color: var(--color-gold);
+  transition: opacity var(--duration-fast);
+}
+
+.reading-controls__button:disabled {
+  opacity: 0.2;
+  cursor: default;
+}
+
+.progress,
+.reading-controls__upcoming {
+  font-size: 0.8rem;
+  letter-spacing: 0.2em;
+  color: var(--color-text-muted);
+}
+
+.reading-controls__upcoming {
+  color: var(--color-gold);
+  letter-spacing: 0.08em;
+}

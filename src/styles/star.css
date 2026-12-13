@@ -1,0 +1,60 @@
+/* Interactive stars: idle, hovered, focused and active. */
+.star {
+  outline: none;
+  transition: opacity var(--duration-medium) var(--ease-gentle);
+}
+
+.star__hit-area {
+  fill: transparent;
+}
+
+.star__glow,
+.star__core {
+  transform-box: fill-box;
+  transform-origin: center;
+  transition: opacity var(--duration-fast), transform var(--duration-medium) var(--ease-gentle);
+}
+
+.star__glow {
+  opacity: 0.4;
+}
+
+.star__core {
+  fill: var(--color-star);
+}
+
+.constellation--idle:is(:hover, :focus-visible) .star__glow,
+.constellation--focused .star__glow {
+  opacity: 0.9;
+}
+
+.constellation--idle:is(:hover, :focus-visible) .star__core {
+  transform: scale(1.2);
+}
+
+.star--interactive {
+  cursor: pointer;
+}
+
+.star--interactive:is(:hover, :focus-visible) .star__core {
+  transform: scale(1.35);
+}
+
+.star--interactive:focus-visible .star__hit-area {
+  stroke: var(--accent);
+  stroke-opacity: 0.6;
+  vector-effect: non-scaling-stroke;
+}
+
+.constellation--reading .star:not(.star--active) {
+  opacity: 0.55;
+}
+
+.star--active .star__core {
+  transform: scale(1.7);
+}
+
+.star--active .star__glow {
+  opacity: 1;
+  transform: scale(1.6);
+}

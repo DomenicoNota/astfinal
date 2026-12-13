@@ -1,0 +1,29 @@
+/* Small screens and reduced-motion preferences. */
+@media (max-width: 760px) {
+  .reading-panel {
+    top: auto;
+    left: var(--edge-space);
+    right: var(--edge-space);
+    bottom: var(--edge-space);
+    width: auto;
+    max-height: 46vh;
+    transform: none;
+    padding: 1.2rem 1.3rem 0.8rem;
+  }
+
+  .sky--star ~ .constellation-header .constellation-header__topic {
+    display: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-delay: 0s !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    transition-delay: 0s !important;
+  }
+}

@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-150 -160 300 310">
+  <!-- Coordinates match the constellation's local star coordinates. -->
+  <g fill="#f3d89a" fill-opacity="0.1">
+    <circle cx="-118" cy="-90" r="26"/>
+    <circle cx="-96" cy="-58" r="28"/>
+    <circle cx="-62" cy="-44" r="30"/>
+    <circle cx="-74" cy="-96" r="30"/>
+    <circle cx="-34" cy="-126" r="28"/>
+    <circle cx="-24" cy="-82" r="34"/>
+    <circle cx="0" cy="-138" r="22"/>
+    <circle cx="26" cy="-122" r="28"/>
+    <circle cx="28" cy="-76" r="34"/>
+    <circle cx="70" cy="-102" r="30"/>
+    <circle cx="112" cy="-100" r="26"/>
+    <circle cx="64" cy="-48" r="30"/>
+    <circle cx="98" cy="-66" r="26"/>
+    <circle cx="0" cy="-40" r="30"/>
+  </g>
+  <g fill="none" stroke="#f3e2b8" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M -11 96 C -7 70 -6 36 -4 8 L 4 8 C 6 36 7 70 11 96 Z"
+          fill="#f3e2b8" fill-opacity="0.22" stroke-opacity="0.9" stroke-width="1"/>
+    <g stroke-opacity="0.85" stroke-width="1.8">
+      <path d="M -3 10 C -18 -6 -40 -24 -58 -36"/>
+      <path d="M -58 -36 C -80 -48 -104 -64 -120 -86"/>
+      <path d="M -58 -36 C -52 -70 -42 -104 -32 -130"/>
+      <path d="M 3 10 C 20 -8 44 -30 62 -44"/>
+      <path d="M 62 -44 C 84 -58 104 -78 116 -100"/>
+      <path d="M 62 -44 C 52 -74 38 -102 28 -124"/>
+      <path d="M 0 8 C 2 -30 -2 -70 1 -112" stroke-width="1.1"/>
+      <path d="M -90 -60 C -98 -76 -100 -90 -96 -104" stroke-width="0.9"/>
+      <path d="M 92 -72 C 104 -66 116 -66 128 -72" stroke-width="0.9"/>
+    </g>
+    <g stroke-opacity="0.7" stroke-width="1.5">
+      <path d="M -6 94 C -26 100 -52 106 -80 122"/>
+      <path d="M 6 94 C 28 98 54 104 82 116"/>
+      <path d="M -3 97 C -10 112 -18 126 -30 140"/>
+      <path d="M 3 97 C 12 112 24 126 40 140"/>
+      <path d="M -46 106 C -58 118 -62 128 -70 142"/>
+      <path d="M 48 104 C 62 114 72 122 88 132"/>
+    </g>
+    <path d="M -138 98 Q 0 84 138 98" stroke-opacity="0.3" stroke-width="0.9"/>
+  </g>
+</svg>
