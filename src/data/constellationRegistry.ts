@@ -1,14 +1,15 @@
 import type { ConstellationDefinition, StarGeometry } from '../types/constellation';
 import type { TourStop } from '../types/exploration';
 import { assertValidConstellations } from '../utils/validateConstellation';
-import { theKite } from './constellations/the-kite/definition';
+import { theHourglass } from './constellations/the-hourglass/definition';
 import { treeOfBelonging } from './constellations/tree-of-belonging/definition';
 
 /**
  * The single list of constellations in the sky.
  * To add one, import its definition and append it here.
+ * The-kite/ is an unregistered template to copy for new constellations.
  */
-export const constellations = assertValidConstellations([treeOfBelonging, theKite]);
+export const constellations = assertValidConstellations([treeOfBelonging, theHourglass]);
 
 const constellationsById = new Map(constellations.map((item) => [item.id, item]));
 

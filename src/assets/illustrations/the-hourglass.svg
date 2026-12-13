@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-110 -160 220 320">
+  <!-- Coordinates match the constellation's local star coordinates. -->
+  <g fill="none" stroke="#dbe7fb" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="-96" y="-146" width="192" height="12" rx="4" fill="#dbe7fb" fill-opacity="0.12" stroke-opacity="0.8" stroke-width="1.2"/>
+    <rect x="-96" y="134" width="192" height="12" rx="4" fill="#dbe7fb" fill-opacity="0.12" stroke-opacity="0.8" stroke-width="1.2"/>
+    <g stroke-opacity="0.45" stroke-width="1.6">
+      <path d="M -88 -134 L -88 134"/>
+      <path d="M 88 -134 L 88 134"/>
+    </g>
+    <g stroke-opacity="0.85" stroke-width="1.6">
+      <path d="M -70 -134 C -72 -70 -10 -30 -6 0 C -10 30 -72 70 -70 134"/>
+      <path d="M 70 -134 C 72 -70 10 -30 6 0 C 10 30 72 70 70 134"/>
+    </g>
+    <path d="M -34 -42 Q 0 -32 34 -42 C 22 -24 9 -10 0 -2 C -9 -10 -22 -24 -34 -42 Z"
+          fill="#f3d89a" fill-opacity="0.34" stroke="#f3d89a" stroke-opacity="0.45" stroke-width="0.9"/>
+    <path d="M 0 0 L 0 92" stroke="#f3d89a" stroke-opacity="0.5" stroke-width="1" stroke-dasharray="2 5"/>
+    <path d="M -66 133 Q -30 106 0 98 Q 30 106 66 133 Z"
+          fill="#f3d89a" fill-opacity="0.36" stroke="#f3d89a" stroke-opacity="0.5" stroke-width="0.9"/>
+  </g>
+</svg>

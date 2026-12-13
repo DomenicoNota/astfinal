@@ -53,7 +53,7 @@ Key ideas:
 
 ## Create a new constellation
 
-1. Copy `src/data/constellations/the-kite/` to a new folder, e.g. `the-river/`.
+1. Copy `src/data/constellations/the-kite/` (a template that isn't shown in the sky) to a new folder, e.g. `the-river/`.
 2. **`geometry.ts`**: list the stars, with coordinates relative to the constellation's centre (y grows downward; ±150 is a good size). `size` and `brightness` are optional.
    ```ts
    stars: [{ id: 'source', x: -90, y: -40 }, { id: 'delta', x: 80, y: 60, size: 1.2 }],
@@ -63,7 +63,7 @@ Key ideas:
 4. **`definition.ts`**: set `id`, `title`, `author`, `topic`, `description`, `position` (world units, inside 1600 × 900), `readingOrder` (every star id, once, in reading order), and an optional `accentColor`.
 5. Register it in `src/data/constellationRegistry.ts`:
    ```ts
-   export const constellations = assertValidConstellations([treeOfBelonging, theKite, theRiver]);
+   export const constellations = assertValidConstellations([treeOfBelonging, theHourglass, theRiver]);
    ```
    The order of this list is the presentation order used by the next arrow.
 

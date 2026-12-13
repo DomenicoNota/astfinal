@@ -2,7 +2,10 @@ import type { ConstellationDefinition } from '../../../types/constellation';
 import { kiteContent } from './content';
 import { kiteGeometry } from './geometry';
 
-/** A template constellation with no illustration, showing the minimum setup. */
+/**
+ * A template constellation with no illustration, showing the minimum setup.
+ * Not registered in the sky: copy this folder to start a new constellation.
+ */
 export const theKite: ConstellationDefinition = {
   id: 'the-kite',
   title: 'The Kite',
