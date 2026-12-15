@@ -3,6 +3,7 @@ import type { TourStop } from '../types/exploration';
 import { assertValidConstellations } from '../utils/validateConstellation';
 import { altair } from './constellations/altair/definition';
 import { chandaMamasRing } from './constellations/chanda-mamas-ring/definition';
+import { pleiades } from './constellations/pleiades/definition';
 import { theHourglass } from './constellations/the-hourglass/definition';
 import { treeOfBelonging } from './constellations/tree-of-belonging/definition';
 import { vega } from './constellations/vega/definition';
@@ -18,6 +19,7 @@ export const constellations = assertValidConstellations([
   chandaMamasRing,
   vega,
   altair,
+  pleiades,
 ]);
 
 const constellationsById = new Map(constellations.map((item) => [item.id, item]));
