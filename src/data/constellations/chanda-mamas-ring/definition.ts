@@ -10,7 +10,7 @@ export const chandaMamasRing: ConstellationDefinition = {
   topic: 'Learning is embedded in memory, history, and story',
   description:
     'A ring of 27 stars, one for every nakshatra the Moon visits in a month: origin stories that turn out to carry real astronomical knowledge.',
-  position: { x: 810, y: 610 },
+  position: { x: 810, y: 545 },
   geometry: ringGeometry,
   content: ringContent,
   readingOrder: [
