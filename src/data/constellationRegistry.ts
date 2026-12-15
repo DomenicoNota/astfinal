@@ -1,6 +1,7 @@
 import type { ConstellationDefinition, StarGeometry } from '../types/constellation';
 import type { TourStop } from '../types/exploration';
 import { assertValidConstellations } from '../utils/validateConstellation';
+import { chandaMamasRing } from './constellations/chanda-mamas-ring/definition';
 import { theHourglass } from './constellations/the-hourglass/definition';
 import { treeOfBelonging } from './constellations/tree-of-belonging/definition';
 
@@ -9,7 +10,11 @@ import { treeOfBelonging } from './constellations/tree-of-belonging/definition';
  * To add one, import its definition and append it here.
  * The-kite/ is an unregistered template to copy for new constellations.
  */
-export const constellations = assertValidConstellations([treeOfBelonging, theHourglass]);
+export const constellations = assertValidConstellations([
+  treeOfBelonging,
+  theHourglass,
+  chandaMamasRing,
+]);
 
 const constellationsById = new Map(constellations.map((item) => [item.id, item]));
 

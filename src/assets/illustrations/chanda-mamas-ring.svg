@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-170 -170 340 340">
+  <!-- The full ring of 27 nakshatras; 9 of them are the real, clickable key
+       stars drawn by the app itself and sit on top of this faint backdrop. -->
+  <style>
+    .chanda-moon { animation: chanda-orbit 48s linear infinite; transform-origin: 0px 0px; }
+    @keyframes chanda-orbit { to { transform: rotate(360deg); } }
+  </style>
+  <circle cx="0" cy="0" r="140" fill="none" stroke="#cfd3ec" stroke-opacity="0.22" stroke-width="1"/>
+  <g fill="#e7e2f5" fill-opacity="0.38">
+    <circle cx="0" cy="-140" r="3.2"/>
+    <circle cx="32.3" cy="-136.2" r="3.2"/>
+    <circle cx="62.8" cy="-125.1" r="3.2"/>
+    <circle cx="90" cy="-107.2" r="3.2"/>
+    <circle cx="112.3" cy="-83.6" r="3.2"/>
+    <circle cx="128.6" cy="-55.5" r="3.2"/>
+    <circle cx="137.9" cy="-24.3" r="3.2"/>
+    <circle cx="139.8" cy="8.1" r="3.2"/>
+    <circle cx="134.1" cy="40.2" r="3.2"/>
+    <circle cx="121.2" cy="70" r="3.2"/>
+    <circle cx="101.8" cy="96.1" r="3.2"/>
+    <circle cx="76.9" cy="117" r="3.2"/>
+    <circle cx="47.9" cy="131.6" r="3.2"/>
+    <circle cx="16.3" cy="139.1" r="3.2"/>
+    <circle cx="-16.3" cy="139.1" r="3.2"/>
+    <circle cx="-47.9" cy="131.6" r="3.2"/>
+    <circle cx="-76.9" cy="117" r="3.2"/>
+    <circle cx="-101.8" cy="96.1" r="3.2"/>
+    <circle cx="-121.2" cy="70" r="3.2"/>
+    <circle cx="-134.1" cy="40.2" r="3.2"/>
+    <circle cx="-139.8" cy="8.1" r="3.2"/>
+    <circle cx="-137.9" cy="-24.3" r="3.2"/>
+    <circle cx="-128.6" cy="-55.5" r="3.2"/>
+    <circle cx="-112.3" cy="-83.6" r="3.2"/>
+    <circle cx="-90" cy="-107.2" r="3.2"/>
+    <circle cx="-62.8" cy="-125.1" r="3.2"/>
+    <circle cx="-32.3" cy="-136.2" r="3.2"/>
+  </g>
+  <!-- A small Moon, slowly circling the ring. -->
+  <g class="chanda-moon">
+    <circle cx="0" cy="-158" r="6.4" fill="#f3efe0" fill-opacity="0.55"/>
+    <circle cx="2.6" cy="-160.2" r="5.6" fill="#0b0d1a" fill-opacity="0.45"/>
+  </g>
+</svg>
