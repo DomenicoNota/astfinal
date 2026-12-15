@@ -1,9 +1,11 @@
 import type { ConstellationDefinition, StarGeometry } from '../types/constellation';
 import type { TourStop } from '../types/exploration';
 import { assertValidConstellations } from '../utils/validateConstellation';
+import { altair } from './constellations/altair/definition';
 import { chandaMamasRing } from './constellations/chanda-mamas-ring/definition';
 import { theHourglass } from './constellations/the-hourglass/definition';
 import { treeOfBelonging } from './constellations/tree-of-belonging/definition';
+import { vega } from './constellations/vega/definition';
 
 /**
  * The single list of constellations in the sky.
@@ -14,6 +16,8 @@ export const constellations = assertValidConstellations([
   treeOfBelonging,
   theHourglass,
   chandaMamasRing,
+  vega,
+  altair,
 ]);
 
 const constellationsById = new Map(constellations.map((item) => [item.id, item]));

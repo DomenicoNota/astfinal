@@ -1,0 +1,16 @@
+/* The faint dashed line drawn between stars of different constellations. */
+.sky-link-group {
+  pointer-events: none;
+  transition: opacity var(--duration-slow) var(--ease-gentle);
+}
+
+.sky-link-group--hidden {
+  opacity: 0;
+}
+
+.sky-link {
+  stroke: var(--color-text-faint);
+  stroke-opacity: 0.5;
+  stroke-width: 1;
+  stroke-dasharray: 4 6;
+}

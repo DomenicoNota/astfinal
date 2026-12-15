@@ -7,6 +7,7 @@ import {
 import type { PanelSide } from '../../types/camera';
 import type { ExplorationActions, ExplorationState } from '../../types/exploration';
 import { Constellation } from '../constellation/Constellation';
+import { SkyLinks } from './SkyLinks';
 import { SkyViewport } from './SkyViewport';
 import { Starfield } from './Starfield';
 
@@ -26,6 +27,7 @@ export function NightSky({ state, actions, panelSide, reducedMotion }: NightSkyP
       reducedMotion={reducedMotion}
     >
       <Starfield />
+      <SkyLinks visible={state.view === 'overview'} />
       {constellations.map((definition) => (
         <Constellation
           key={definition.id}
