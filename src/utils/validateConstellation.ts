@@ -20,7 +20,14 @@ export function validateConstellation(definition: ConstellationDefinition): stri
   readingOrder.forEach((id) => {
     if (!known.has(id)) problems.push(`readingOrder uses unknown star "${id}"`);
   });
+  const decorativeIds = new Set(geometry.stars.filter((star) => star.decorative).map((star) => star.id));
+
   starIds.forEach((id) => {
+    if (decorativeIds.has(id)) {
+      if (content[id]) problems.push(`decorative star "${id}" has content`);
+      if (readingOrder.includes(id)) problems.push(`decorative star "${id}" appears in readingOrder`);
+      return;
+    }
     if (!content[id]) problems.push(`star "${id}" has no content`);
     if (!readingOrder.includes(id)) problems.push(`star "${id}" is missing from readingOrder`);
   });

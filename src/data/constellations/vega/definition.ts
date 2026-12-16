@@ -14,4 +14,5 @@ export const vega: ConstellationDefinition = {
   content: vegaContent,
   readingOrder: ['vega', 'upper-right', 'lower-right', 'lower-left', 'upper-left'],
   accentColor: '#dce6ff',
+  continuesInto: 'altair',
 };

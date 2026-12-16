@@ -12,6 +12,6 @@ export const altair: ConstellationDefinition = {
   position: { x: 820, y: 220 },
   geometry: altairGeometry,
   content: altairContent,
-  readingOrder: ['upper-companion', 'altair', 'lower-companion', 'crossing-point', 'tail'],
+  readingOrder: ['upper-companion', 'altair', 'crossing-point', 'tail'],
   accentColor: '#fff3dd',
 };

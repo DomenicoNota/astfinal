@@ -5,6 +5,7 @@ import { altair } from './constellations/altair/definition';
 import { chandaMamasRing } from './constellations/chanda-mamas-ring/definition';
 import { coronaBorealis } from './constellations/corona-borealis/definition';
 import { pleiades } from './constellations/pleiades/definition';
+import { theBigDipper } from './constellations/the-big-dipper/definition';
 import { theHourglass } from './constellations/the-hourglass/definition';
 import { treeOfBelonging } from './constellations/tree-of-belonging/definition';
 import { vega } from './constellations/vega/definition';
@@ -22,6 +23,7 @@ export const constellations = assertValidConstellations([
   altair,
   pleiades,
   coronaBorealis,
+  theBigDipper,
 ]);
 
 const constellationsById = new Map(constellations.map((item) => [item.id, item]));
@@ -30,6 +32,7 @@ const constellationsById = new Map(constellations.map((item) => [item.id, item])
 export const constellationTour: readonly TourStop[] = constellations.map((item) => ({
   constellationId: item.id,
   starCount: item.readingOrder.length,
+  continuesInto: item.continuesInto,
 }));
 
 export function getConstellation(id: string): ConstellationDefinition | undefined {

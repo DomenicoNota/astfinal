@@ -10,10 +10,6 @@ export const altairContent: ConstellationContent = {
     title: 'Beyond Logical Correctness',
     text: `As a mathematics student, I realized that logically correct solutions may still overlook important social and environmental relationships.`,
   },
-  'lower-companion': {
-    title: 'Stone Circles, Shared Knowledge',
-    text: `Sydney's reflection on the Stone Circles Project deepened my appreciation for intergenerational knowledge and the responsibility of preserving cultural traditions.`,
-  },
   'crossing-point': {
     title: 'Learning From the Group',
     text: `Learning from my group members helped me recognize the value of different cultural perspectives and ways of knowing.`,

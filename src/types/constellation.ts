@@ -7,6 +7,8 @@ export interface StarGeometry extends Point {
   size?: number;
   /** Brightness from 0 to 1. Defaults to 0.9. */
   brightness?: number;
+  /** A star drawn in the sky but with no title, text or click/focus behaviour. */
+  decorative?: boolean;
 }
 
 /** A line between two stars, given by their ids. */
@@ -55,4 +57,6 @@ export interface ConstellationDefinition {
   readingOrder: string[];
   illustration?: ConstellationIllustration;
   accentColor?: string;
+  /** If set, "next" past this constellation's last star opens this one's first star directly, skipping its overview stop. */
+  continuesInto?: string;
 }
