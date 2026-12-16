@@ -6,9 +6,14 @@ function clampIndex(index: number, count: number): number {
   return Math.min(Math.max(index, 0), count - 1);
 }
 
-/** After the last star: the next constellation, or the whole sky at the end. */
+/** After the last star: a linked constellation's first star, the next constellation, or the whole sky at the end. */
 function advancePastLastStar(tour: readonly TourStop[], constellationId: string): ExplorationState {
   const position = tour.findIndex((stop) => stop.constellationId === constellationId);
+  const current = tour[position];
+  if (current?.continuesInto) {
+    const linked = tour.find((stop) => stop.constellationId === current.continuesInto);
+    if (linked) return { view: 'star', constellationId: linked.constellationId, starCount: linked.starCount, starIndex: 0 };
+  }
   const upcoming = tour[position + 1];
   return upcoming ? { view: 'constellation', ...upcoming } : initialExplorationState;
 }

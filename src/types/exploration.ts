@@ -31,6 +31,8 @@ export interface ExplorationActions {
 export interface TourStop {
   constellationId: string;
   starCount: number;
+  /** If set, "next" past this stop's last star opens this constellation's first star directly. */
+  continuesInto?: string;
 }
 
 /** How a constellation should appear given the current view. */

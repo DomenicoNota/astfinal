@@ -1,4 +1,4 @@
-import { getNextConstellation } from '../../data/constellationRegistry';
+import { getConstellation, getNextConstellation } from '../../data/constellationRegistry';
 import type { ConstellationStatus, ExplorationState } from '../../types/exploration';
 
 /** Whether a constellation is selectable, the focus, or in the background. */
@@ -22,6 +22,9 @@ export function getActiveStarIndex(
 /** On a constellation's last star, says where "next" leads; otherwise undefined. */
 export function getUpcomingLabel(state: ExplorationState): string | undefined {
   if (state.view !== 'star' || state.starIndex < state.starCount - 1) return undefined;
-  const upcoming = getNextConstellation(state.constellationId);
+  const current = getConstellation(state.constellationId);
+  const upcoming = current?.continuesInto
+    ? getConstellation(current.continuesInto)
+    : getNextConstellation(state.constellationId);
   return upcoming ? `Next: ${upcoming.title}` : 'Back to the night sky';
 }

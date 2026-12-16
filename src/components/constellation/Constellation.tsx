@@ -52,7 +52,7 @@ export const Constellation = memo(function Constellation(props: ConstellationPro
           readingIndex={readingOrder.indexOf(star.id)}
           title={content[star.id]?.title ?? star.id}
           glowId={glowId}
-          interactive={status === 'focused'}
+          interactive={status === 'focused' && !star.decorative}
           active={star.id === activeStarId}
           onSelect={onSelectStar}
         />

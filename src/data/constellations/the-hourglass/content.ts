@@ -5,7 +5,7 @@ import type { ConstellationContent } from '../../../types/constellation';
 export const hourglassContent: ConstellationContent = {
   'heart-of-the-sky': {
     title: 'Heart of the Sky',
-    text: `• The Cree were able to identify the star at the centre of the 26,000-year precessional cycle of the Earth.\n\n• They called this star Mitde Gizik, or "Heart of the Sky."`,
+    text: `• The Cree were able to identify the star at the centre of the 26,000-year precessional cycle of the Earth.\n\n• They called this star Mitde Gizik or "Heart of the Sky."`,
   },
   'lifetime-of-observation': {
     title: 'A Lifetime of Observation',
@@ -13,7 +13,7 @@ export const hourglassContent: ConstellationContent = {
   },
   'seven-generations': {
     title: 'Seven Generations',
-    text: `• Mitde Gizik's identification adds a new meaning to "choices benefiting future generations."\n\n• Changed my view of the Seven Generations Principle from focusing on a lack of negative consequences in the future to guaranteeing positive consequences in the future.\n\n• Consider future generations when making decisions about knowledge preservation.`,
+    text: `• Mitde Gizik identification adds a new meaning to "choices benefiting future generations."\n\n• Changed my view of the Seven Generations principle from focusing on a lack of negative consequences in the future to guaranteeing positive consequences in the future.\n\n• Consider future generations when making decisions about knowledge preservation.`,
   },
   'foresight-and-patience': {
     title: 'Foresight and Patience',
@@ -37,7 +37,7 @@ export const hourglassContent: ConstellationContent = {
   },
   'the-long-term-view': {
     title: 'The Long-Term View',
-    text: `• From the example of the Cree people, I want to put more value on long processes without instant rewards.\n\n• As a student this can be hard, but I will make more long-term goals and approach them with patience.`,
+    text: `• From the example of the Cree people, I want to put more value on long processes without instant rewards.\n\n• As a student this can be hard, but I will make more long term goals and approach them with patience.`,
   },
   'why-an-hourglass': {
     title: 'Why an Hourglass',
